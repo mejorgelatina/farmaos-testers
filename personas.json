@@ -423,8 +423,8 @@
   {
     "id": "psicologa_ipad",
     "platform": "web",
-    "profile": "Psicóloga, 38, nueva en farmaOs, usa un iPad horizontal en consultorio, paciencia media.",
-    "goal": "Crear su organización, agendar un paciente, abrir La Sesión, escribir una nota, cerrar la consulta y cobrarla.",
+    "profile": "Psicóloga dueña/terapeuta, 38, nueva en farmaOs, usa un iPad horizontal en consultorio, paciencia media.",
+    "goal": "Rol dueña/terapeuta: crear su organización, agendar un paciente, abrir La Sesión, escribir una nota, cerrar la consulta y cobrarla.",
     "locale": "es-MX",
     "geo": [
       19.4326,
@@ -439,8 +439,8 @@
   {
     "id": "psicologa_ipad_mini",
     "platform": "web",
-    "profile": "Psicóloga, 55, vista cansada, usa contraste alto, iPad mini en vertical, paciencia baja con pantallas saturadas.",
-    "goal": "El mismo flujo que psicologa_ipad, fijándose en si el texto y los botones se leen bien.",
+    "profile": "Encargada de recepción, 55, vista cansada, usa contraste alto, iPad mini en vertical, paciencia baja con pantallas saturadas.",
+    "goal": "Rol recepción: crear la organización, agendar/reagendar citas de 2 pacientes, hacer el check-in del día, sin entrar a notas clínicas.",
     "locale": "es-MX",
     "geo": [
       19.4326,
@@ -456,8 +456,8 @@
   {
     "id": "psicologa_android",
     "platform": "web",
-    "profile": "Psicóloga, 29, prueba primero desde su celular Android antes de pasarse al iPad en consulta.",
-    "goal": "El mismo flujo que psicologa_ipad, para ver si algo se rompe en Chrome/Android.",
+    "profile": "Encargada de caja, 29, revisa el día desde su celular Android antes de pasarse al mostrador.",
+    "goal": "Rol caja: crear la organización, agendar un paciente, cobrar su sesión y revisar el corte/cuenta de caja del día.",
     "locale": "es-MX",
     "geo": [
       19.4326,
